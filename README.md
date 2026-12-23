@@ -10,7 +10,7 @@ Dê dois cliques em `index.html`, ou sirva a pasta:
 npx serve .
 ```
 
-## Download (hoje: em breve)
+## Download (ligado)
 
 Tudo se controla em `config.js`, junto com o número da versão mostrado na página (o mesmo do `app.json` do app).
 
