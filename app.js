@@ -2,6 +2,8 @@
   const root = document.documentElement;
   if (window.FALTOU_APK) {
     document.querySelectorAll('[data-apk]').forEach((a) => (a.href = window.FALTOU_APK));
+    document.querySelectorAll('[data-ready]').forEach((n) => (n.hidden = false));
+    document.querySelectorAll('[data-soon]').forEach((n) => (n.hidden = true));
   }
 
   if (window.FALTOU_VERSION) {
