@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faltou: lista de mercado que soma na hora e avisa o que ficou de fora</title>
+<meta name="description" content="App Android grátis: anote o que põe no carrinho, veja o total crescer e descubra o que faltou em relação aos meses anteriores.">
+<meta name="theme-color" content="#2A3BC4">
+<link rel="icon" href="assets/logo-small.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="nav">
+  <a class="brand" href="#topo"><img src="assets/logo-small.svg" alt="" width="40" height="40">Faltou</a>
+  <nav aria-label="Seções"><a href="#recursos">Recursos</a><a href="#telas">Telas</a><a href="#instalar">Instalar</a><a href="#perguntas">Perguntas</a></nav>
+  <button class="pause" type="button" aria-pressed="false" aria-label="Pausar animações"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
+  <a class="btn small" data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar</a>
+</header>
+<main id="conteudo">
+<section class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Chegue no caixa sabendo o total. E em casa, <span class="slot">com o café.</span></h1>
+      <p class="lead">Faltou é a lista de mercado que soma a compra enquanto você enche o carrinho e avisa o que ficou de fora.</p>
+      <div class="cta"><a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><a class="link" href="#instalar">Como instalar</a></div>
+      <p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p>
+    </div>
+    <div class="scene hero-scene" data-scene="hero" data-steps="6" data-from="3"><div class="fx" aria-hidden="true">
+  <svg class="cart" viewBox="230 150 560 620"><path class="frame" d="M282 318H346L418 632H700"/><path class="basket" d="M372 402H746L698 562H409Z"/><circle cx="450" cy="712" r="46"/><circle cx="668" cy="712" r="46"/></svg>
+  <i class="drop d1">Café</i><i class="drop d2">Arroz</i><i class="drop d3">Leite</i>
+  <div class="float-tag"><small>na etiqueta</small><strong data-big>R$ 93,87</strong></div>
+  <div class="float-miss"><b>Faltou o café</b><small>do costume</small></div></div><figure class="phone hero-phone" role="img" aria-label="Demonstração: itens entram na compra, o total soma na hora e o app avisa o que ainda falta."><div class="screen" aria-hidden="true"><header class="app-top"><b>Compra 2</b><small>Dezembro</small></header>
+   <div class="warn" data-at="6"><b>2 coisas do costume</b> ainda não entraram</div>
+   <ul class="rows">
+     <li class="row" data-at="1"><span><b>Leite integral</b><small>12 un × R$ 5,19</small></span><em>R$ 62,28</em></li>
+     <li class="row" data-at="2"><span><b>Ovos</b><small>2 dz × R$ 11,90</small></span><em>R$ 23,80</em></li>
+     <li class="row" data-at="3"><span><b>Banana</b><small>1,200 kg × R$ 6,49</small></span><em>R$ 7,79</em></li>
+     <li class="row" data-at="4"><span><b>Pão de forma</b><small>1 un × R$ 9,99</small></span><em>R$ 9,99</em></li>
+     <li class="row" data-at="5"><span><b>Queijo muçarela</b><small>300 g × R$ 49,90</small></span><em>R$ 14,97</em></li>
+   </ul>
+   <div class="tag"><small data-count>0 itens</small><strong data-total>R$ 0,00</strong></div>
+   <div class="fake-btn">+ Adicionar item</div></div></figure></div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div><span>Café <b>R$ 18,90</b></span><span>Arroz 5 kg <b>R$ 27,90</b></span><span>Feijão <b>R$ 8,49</b></span><span>Leite <b>R$ 5,19</b></span><span>Ovos <b>R$ 11,90</b></span><span>Açúcar <b>R$ 4,99</b></span><span>Óleo de soja <b>R$ 7,29</b></span><span>Café <b>R$ 18,90</b></span><span>Arroz 5 kg <b>R$ 27,90</b></span><span>Feijão <b>R$ 8,49</b></span><span>Leite <b>R$ 5,19</b></span><span>Ovos <b>R$ 11,90</b></span><span>Açúcar <b>R$ 4,99</b></span><span>Óleo de soja <b>R$ 7,29</b></span><span>Café <b>R$ 18,90</b></span><span>Arroz 5 kg <b>R$ 27,90</b></span><span>Feijão <b>R$ 8,49</b></span><span>Leite <b>R$ 5,19</b></span><span>Ovos <b>R$ 11,90</b></span><span>Açúcar <b>R$ 4,99</b></span><span>Óleo de soja <b>R$ 7,29</b></span><span>Café <b>R$ 18,90</b></span><span>Arroz 5 kg <b>R$ 27,90</b></span><span>Feijão <b>R$ 8,49</b></span><span>Leite <b>R$ 5,19</b></span><span>Ovos <b>R$ 11,90</b></span><span>Açúcar <b>R$ 4,99</b></span><span>Óleo de soja <b>R$ 7,29</b></span></div></div>
+
+<section class="problem wrap" aria-labelledby="h-problema">
+  <h2 id="h-problema">Todo mês a mesma cena.</h2>
+  <div class="receipts">
+    <article class="receipt"><p class="step">No corredor</p><h3>“Quanto já deu?”</h3><p>Conta de cabeça, perde o fio, e o total só aparece no caixa.</p><p class="sum"><span>TOTAL</span><span>R$ ???,??</span></p></article>
+    <article class="receipt"><p class="step">Na cozinha</p><h3>“Cadê o café?”</h3><p>Guardando as sacolas, você descobre o que não veio. Aí é voltar ao mercado ou ficar sem.</p><p class="sum missing"><span>CAFÉ</span><span>faltou</span></p></article>
+  </div>
+</section>
+
+<section class="features wrap" id="recursos" aria-labelledby="h-recursos">
+  <h2 id="h-recursos">O que ele faz por você</h2>
+  <article class="feature" id="total">
+    <div class="copy"><p class="kicker">Total ao vivo</p><h3>Cada item no carrinho, o total na etiqueta.</h3><p>Anote nome, quantidade e preço (em un, kg, g, L, mL, pct, cx ou dz). O total da compra e o do mês mudam na hora. Sem preço ainda? Pode deixar em branco. O app sugere o que você já comprou e mostra o último preço pago.</p></div>
+    <div class="scene stage s-total" data-scene="total" data-steps="5" data-from="1" role="img" aria-label="Demonstração: a quantidade de café sobe de um para três e o total acompanha."><div class="inner" aria-hidden="true"><div class="card"><b class="big">Café 500 g</b><small>último preço: R$ 18,90</small>
+      <i class="ping" data-ping>+ R$ 18,90</i><div class="stepper"><span>−</span><strong data-qty>1</strong><span class="plus">+</span></div></div>
+      <div class="tag"><small>total da compra</small><strong data-sum>R$ 144,92</strong></div></div></div>
+  </article>
+  <article class="feature" id="faltou">
+    <div class="copy"><p class="kicker">O que faltou</p><h3>O café não fica mais para trás.</h3><p>O Faltou compara o mês com até três meses anteriores e lista o que você costuma levar e ainda não entrou. “Peguei” põe na compra. “Este mês não” tira o aviso só daquele mês.</p></div>
+    <div class="scene stage s-miss" data-scene="miss" data-steps="6" role="img" aria-label="Demonstração: três itens faltando; tocar em Peguei coloca cada um na compra."><div class="inner" aria-hidden="true"><p class="miss-head"><b data-left>3 itens</b> do costume ainda não entraram</p>
+      <div class="miss" data-out="2" data-press="1"><b>Café</b><small>em 2 de 2 meses</small><span class="got"><span class="a">+ Peguei</span><span class="b">✓ Na compra</span></span></div><div class="miss" data-out="4" data-press="3"><b>Detergente</b><small>em 2 de 2 meses</small><span class="got"><span class="a">+ Peguei</span><span class="b">✓ Na compra</span></span></div><div class="miss" data-out="6" data-press="5"><b>Sabão em pó</b><small>em 2 de 2 meses</small><span class="got"><span class="a">+ Peguei</span><span class="b">✓ Na compra</span></span></div>
+      </div></div>
+  </article>
+  <article class="feature" id="etiqueta">
+    <div class="copy"><p class="kicker">Etiqueta pela câmera</p><h3>Aponte para a prateleira.</h3><p>No app instalado, a câmera lê nome e preço da etiqueta. Também dá para ler o código de barras, que preenche o nome do produto. É um recurso novo: a leitura pode errar, então confira antes de somar.</p></div>
+    <div class="scene stage s-label" data-scene="label" data-steps="6" role="img" aria-label="Demonstração: a câmera lê uma etiqueta e preenche nome e preço para conferência."><div class="inner" aria-hidden="true"><div class="view"><div class="shelf"><small>ARROZ TIPO 1 5KG</small><strong>R$ 27,90</strong><i class="bars"></i></div><i class="beam" data-on="1" data-off="3"></i></div>
+      <div class="card"><small>Nome</small><b class="field"><span data-at="3">Arroz tipo 1 5 kg</span></b><small>Preço</small><b class="field"><span data-at="4">R$ 27,90</span></b></div>
+      <div class="fake-btn" data-at="5">Conferi, somar</div></div></div>
+  </article>
+  <article class="feature" id="cupom">
+    <div class="copy"><p class="kicker">Cupom por QR Code</p><h3>Do papel do caixa para a lista.</h3><p>No app instalado, o QR Code do cupom fiscal abre a página da Secretaria da Fazenda. Se o portal pedir verificação, é você quem resolve. Os itens passam por uma revisão antes de entrar. Recurso novo, e cada portal é de um jeito: se a leitura falhar, dá para colar o texto do cupom.</p></div>
+    <div class="scene stage s-qr" data-scene="qr" data-steps="7" role="img" aria-label="Demonstração: o QR Code do cupom é lido e os itens aparecem em uma lista para revisar."><div class="inner" aria-hidden="true"><div class="paper" data-off="3"><small>CUPOM FISCAL</small><i class="lines"></i><i class="qr"></i><i class="beam" data-on="1" data-off="3"></i></div>
+      <div class="review"><p data-at="3"><b>Revise antes de somar</b></p>
+      <p class="check" data-at="4"><span>Feijão 1 kg</span><em>R$ 8,49</em></p><p class="check" data-at="5"><span>Óleo de soja</span><em>R$ 7,29</em></p><p class="check" data-at="6"><span>Açúcar 1 kg</span><em>R$ 4,99</em></p></div></div></div>
+  </article>
+  <article class="feature" id="compras">
+    <div class="copy"><p class="kicker">Várias compras</p><h3>O mês inteiro, compra por compra.</h3><p>A grande do começo do mês, a do meio da semana, a da feira. Cada uma com seu total e, se quiser, um nome. Dá para finalizar, reabrir, lançar um mês passado e comparar dois meses.</p></div>
+    <div class="scene stage s-month" data-scene="month" data-steps="5" data-from="1" role="img" aria-label="Demonstração: o total do mês cresce a cada compra lançada."><div class="inner" aria-hidden="true"><div class="card"><small>Dezembro · total do mês</small><strong class="huge" data-month>R$ 0,00</strong>
+      <div class="chart"><i data-at="1" style="--h:100%"></i><i data-at="2" style="--h:44%"></i><i data-at="3" style="--h:42%"></i></div>
+      <ul class="rows"><li class="row" data-at="1"><span><b>Compra do mês</b><small>finalizada</small></span><em>R$ 152,42</em></li><li class="row" data-at="2"><span><b>Feira</b><small>finalizada</small></span><em>R$ 64,30</em></li><li class="row" data-at="3"><span><b>Compra 3</b><small>aberta</small></span><em>R$ 61,72</em></li></ul>
+      <div class="fake-btn">+ Nova compra</div></div></div></div>
+  </article>
+  <article class="feature" id="digital">
+    <div class="copy"><p class="kicker">Bloqueio por digital</p><h3>Sua lista, sua digital.</h3><p>Ligue o bloqueio nas configurações e o app só abre com a sua digital ou a senha do aparelho.</p></div>
+    <div class="scene stage s-lock" data-scene="lock" data-steps="5" role="img" aria-label="Demonstração: a digital é reconhecida e o app abre."><div class="inner" aria-hidden="true"><div class="lock"><svg class="print" viewBox="0 0 100 100"><path d="M22 70c-6-24 4-48 28-48s34 22 28 44"/><path d="M33 80c-6-22-4-44 17-44 18 0 21 20 17 40"/><path d="M45 85c-3-14-6-34 5-34s8 16 4 34"/></svg>
+      <b><span data-off="3">Toque no sensor</span><span data-at="3">Aberto</span></b></div></div></div>
+  </article>
+</section>
+
+<section class="screens" id="telas" aria-labelledby="h-telas">
+  <div class="wrap"><h2 id="h-telas">Por dentro do app</h2><p>Capturas feitas na versão web, com dados fictícios. No celular, fontes e controles podem variar um pouco.</p></div>
+  <div class="wrap tools">
+    <div class="themes" role="group" aria-label="Tema das capturas" hidden><button type="button" data-theme="light" aria-pressed="true">Claro</button><button type="button" data-theme="dark" aria-pressed="false">Escuro</button></div>
+    <div class="arrows" hidden><button type="button" data-dir="-1" aria-label="Capturas anteriores">←</button><button type="button" data-dir="1" aria-label="Próximas capturas">→</button></div>
+  </div>
+  <div class="wrap">
+    <div class="shots" data-set="light" tabindex="0" role="region" aria-label="Capturas no tema claro">
+<figure class="shot"><picture><img src="assets/telas/inicio.png" alt="Tela inicial com o total do mês e as compras de cada mês" loading="lazy" width="780" height="1688"></picture><figcaption>Meses e compras</figcaption></figure>
+<figure class="shot"><picture><img src="assets/telas/compra.png" alt="Compra aberta com seis itens e o total na etiqueta amarela" loading="lazy" width="780" height="1688"></picture><figcaption>Compra em andamento</figcaption></figure>
+<figure class="shot"><picture><img src="assets/telas/adicionar.png" alt="Folha para adicionar um item com quantidade e preço" loading="lazy" width="780" height="1688"></picture><figcaption>Adicionar item</figcaption></figure>
+<figure class="shot"><picture><img src="assets/telas/faltou.png" alt="Itens do costume que ainda não entraram no mês" loading="lazy" width="780" height="1688"></picture><figcaption>O que faltou</figcaption></figure>
+<figure class="shot"><picture><img src="assets/telas/comparar.png" alt="Comparação de totais e itens entre dois meses" loading="lazy" width="780" height="1688"></picture><figcaption>Comparar meses</figcaption></figure>
+<figure class="shot"><picture><img src="assets/telas/configuracoes.png" alt="Tela de configurações, com a conta e a segurança" loading="lazy" width="780" height="1688"></picture><figcaption>Configurações</figcaption></figure>
+    </div>
+    <div class="shots" data-set="dark" tabindex="0" role="region" aria-label="Capturas no tema escuro" hidden>
+<figure class="shot"><picture><img src="assets/telas/compra-escuro.png" alt="Compra aberta com seis itens e o total na etiqueta amarela, tema escuro" loading="lazy" width="780" height="1688"></picture><figcaption>Compra em andamento</figcaption></figure>
+<figure class="shot"><picture><img src="assets/telas/faltou-escuro.png" alt="Itens do costume que ainda não entraram no mês, tema escuro" loading="lazy" width="780" height="1688"></picture><figcaption>O que faltou</figcaption></figure>
+    </div>
+    <p class="dark-note" hidden>No escuro há duas capturas por enquanto. As outras telas estão no modo Claro.</p>
+  </div>
+</section>
+
+<section class="install wrap" id="instalar" aria-labelledby="h-instalar">
+  <h2 id="h-instalar">Instalar leva um minuto</h2>
+  <ol>
+    <li><h3>Baixe no celular</h3><p>Abra esta página no Android e toque em Baixar APK. Se o navegador perguntar, confirme o download.</p></li>
+    <li><h3>Abra o arquivo</h3><p>Toque no aviso de download concluído ou procure <b>faltou.apk</b> na pasta Downloads.</p></li>
+    <li><h3>Permita a instalação</h3><p>Se o Android bloquear, toque em <b>Configurações</b>, ligue <b>Permitir desta fonte</b> e volte.</p></li>
+    <li><h3>Instale e abra</h3><p>Toque em <b>Instalar</b>. O Android ou o Play Protect podem avisar que o app vem de fora da loja; leia o aviso antes de seguir.</p></li>
+  </ol>
+  <p class="note">Os nomes dos botões mudam um pouco conforme o aparelho. Depois de instalar, pode desligar a permissão.</p>
+  <div class="cta"><a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p></div>
+</section>
+
+<section class="privacy" aria-labelledby="h-priv">
+  <div class="wrap">
+    <h2 id="h-priv">Sua compra é assunto seu.</h2>
+    <ul>
+      <li><h3>Fica no aparelho</h3><p>Listas e preços são salvos no celular. O app funciona sem internet e sem conta.</p></li>
+      <li><h3>Conta só se quiser</h3><p>Com e-mail e senha, as compras sincronizam entre aparelhos. Aí elas também ficam guardadas na nuvem.</p></li>
+      <li><h3>O que usa a rede</h3><p>O código de barras consulta uma base pública de produtos. O cupom abre o portal da Fazenda.</p></li>
+      <li><h3>Esta página</h3><p>Sem rastreadores, sem cookies, sem nada carregado de outros sites.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="faq wrap" id="perguntas" aria-labelledby="h-faq">
+  <h2 id="h-faq">Perguntas</h2>
+<details><summary>É grátis?</summary><p>Sim. O APK é grátis e tem cerca de 55 MB.</p></details>
+<details><summary>Funciona no iPhone?</summary><p>Não há versão para iPhone para baixar aqui. O arquivo é só para Android.</p></details>
+<details><summary>Precisa de internet?</summary><p>Para anotar, somar e ver o que faltou, não. Usam internet a busca do nome pelo código de barras, a página do cupom e a sincronização. Na primeira leitura de etiqueta, o Android também precisa baixar o leitor de texto.</p></details>
+<details><summary>Preciso criar conta?</summary><p>Não. A conta, com e-mail e senha, serve só para sincronizar entre aparelhos. Se o cadastro estiver desligado, o app avisa e tudo continua no aparelho.</p></details>
+<details><summary>A leitura de etiqueta e de cupom sempre acerta?</summary><p>Não. São recursos recentes. Luz ruim, etiqueta amassada ou um portal diferente podem atrapalhar. Confira sempre antes de somar; digitar continua valendo.</p></details>
+<details><summary>Por que o Android pede uma permissão para instalar?</summary><p>Porque o arquivo vem de fora da loja. A permissão vale para o app que abriu o arquivo (por exemplo, o navegador) e você pode desligar depois.</p></details>
+<details><summary>Como atualizo?</summary><p>Baixe o APK mais novo nesta página e instale por cima.</p></details>
+</section>
+
+<section class="final wrap" id="baixar" aria-labelledby="h-final">
+  <div class="miss-card">
+    <img src="assets/logo.svg" alt="" width="88" height="88" loading="lazy">
+    <h2 id="h-final">Só faltou você baixar.</h2>
+    <p>Na próxima ida ao mercado, o total vai na mão.</p>
+    <a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Peguei: baixar APK</a>
+    <p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p>
+  </div>
+</section>
+</main>
+<footer class="wrap"><p>Faltou, lista de mercado. Versão <span data-version>1.0.0</span>. As telas e demonstrações usam dados fictícios.</p></footer>
+<div class="dock" hidden><p><b>Faltou</b><small>Android, 55 MB, grátis</small></p><a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a></div>
+</body>
+</html>
