@@ -17,7 +17,8 @@
   <a class="brand" href="#topo"><img src="assets/logo-small.svg" alt="" width="40" height="40">Faltou</a>
   <nav aria-label="Seções"><a href="#recursos">Recursos</a><a href="#telas">Telas</a><a href="#instalar">Instalar</a><a href="#perguntas">Perguntas</a></nav>
   <button class="pause" type="button" aria-pressed="false" aria-label="Pausar animações"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M9 6v12M15 6v12"/><path class="i-play" d="M8 5l11 7-11 7z"/></svg></button>
-  <a class="btn small" data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar</a>
+  <span class="soon small" data-soon><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><span class="sr">Download </span>Em breve<span class="sr"> para Android</span></span></span>
+  <a class="btn small" data-ready hidden data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar</a>
 </header>
 <main id="conteudo">
 <section class="hero" id="topo">
@@ -25,7 +26,7 @@
     <div class="hero-copy">
       <h1>Chegue no caixa sabendo o total. E em casa, <span class="slot">com o café.</span></h1>
       <p class="lead">Faltou é a lista de mercado que soma a compra enquanto você enche o carrinho e avisa o que ficou de fora.</p>
-      <div class="cta"><a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><a class="link" href="#instalar">Como instalar</a></div>
+      <div class="cta"><p class="soon" data-soon><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Download em breve para Android</span></p><a class="btn " data-ready hidden data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><a class="link" href="#instalar">Como instalar</a></div>
       <p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p>
     </div>
     <div class="scene hero-scene" data-scene="hero" data-steps="6" data-from="3"><div class="fx" aria-hidden="true">
@@ -122,13 +123,13 @@
 <section class="install wrap" id="instalar" aria-labelledby="h-instalar">
   <h2 id="h-instalar">Instalar leva um minuto</h2>
   <ol>
-    <li><h3>Baixe no celular</h3><p>Abra esta página no Android e toque em Baixar APK. Se o navegador perguntar, confirme o download.</p></li>
+    <li><h3>Baixe no celular</h3><p data-soon>O download ainda não abriu. Quando abrir, acesse esta página no Android e baixe por aqui.</p><p data-ready hidden>Abra esta página no Android e toque em Baixar APK. Se o navegador perguntar, confirme o download.</p></li>
     <li><h3>Abra o arquivo</h3><p>Toque no aviso de download concluído ou procure <b>faltou.apk</b> na pasta Downloads.</p></li>
     <li><h3>Permita a instalação</h3><p>Se o Android bloquear, toque em <b>Configurações</b>, ligue <b>Permitir desta fonte</b> e volte.</p></li>
     <li><h3>Instale e abra</h3><p>Toque em <b>Instalar</b>. O Android ou o Play Protect podem avisar que o app vem de fora da loja; leia o aviso antes de seguir.</p></li>
   </ol>
   <p class="note">Os nomes dos botões mudam um pouco conforme o aparelho. Depois de instalar, pode desligar a permissão.</p>
-  <div class="cta"><a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p></div>
+  <div class="cta"><p class="soon" data-soon><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Download em breve para Android</span></p><a class="btn " data-ready hidden data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a><p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p></div>
 </section>
 
 <section class="privacy" aria-labelledby="h-priv">
@@ -145,26 +146,27 @@
 
 <section class="faq wrap" id="perguntas" aria-labelledby="h-faq">
   <h2 id="h-faq">Perguntas</h2>
-<details><summary>É grátis?</summary><p>Sim. O APK é grátis e tem cerca de 55 MB.</p></details>
+<details><summary>É grátis?</summary><p><span data-soon>Sim, o app é grátis. O download para Android abre em breve.</span><span data-ready hidden>Sim. O APK é grátis e tem cerca de 55 MB.</span></p></details>
 <details><summary>Funciona no iPhone?</summary><p>Não há versão para iPhone para baixar aqui. O arquivo é só para Android.</p></details>
 <details><summary>Precisa de internet?</summary><p>Para anotar, somar e ver o que faltou, não. Usam internet a busca do nome pelo código de barras, a página do cupom e a sincronização. Na primeira leitura de etiqueta, o Android também precisa baixar o leitor de texto.</p></details>
 <details><summary>Preciso criar conta?</summary><p>Não. A conta, com e-mail e senha, serve só para sincronizar entre aparelhos. Se o cadastro estiver desligado, o app avisa e tudo continua no aparelho.</p></details>
 <details><summary>A leitura de etiqueta e de cupom sempre acerta?</summary><p>Não. São recursos recentes. Luz ruim, etiqueta amassada ou um portal diferente podem atrapalhar. Confira sempre antes de somar; digitar continua valendo.</p></details>
 <details><summary>Por que o Android pede uma permissão para instalar?</summary><p>Porque o arquivo vem de fora da loja. A permissão vale para o app que abriu o arquivo (por exemplo, o navegador) e você pode desligar depois.</p></details>
-<details><summary>Como atualizo?</summary><p>Baixe o APK mais novo nesta página e instale por cima.</p></details>
+<details><summary>Como atualizo?</summary><p><span data-soon>O download ainda não abriu. Quando abrir, é só baixar o APK mais novo nesta página e instalar por cima.</span><span data-ready hidden>Baixe o APK mais novo nesta página e instale por cima.</span></p></details>
 </section>
 
 <section class="final wrap" id="baixar" aria-labelledby="h-final">
   <div class="miss-card">
     <img src="assets/logo.svg" alt="" width="88" height="88" loading="lazy">
-    <h2 id="h-final">Só faltou você baixar.</h2>
+    <h2 id="h-final"><span data-soon>Só faltou o download.</span><span data-ready hidden>Só faltou você baixar.</span></h2>
     <p>Na próxima ida ao mercado, o total vai na mão.</p>
-    <a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Peguei: baixar APK</a>
+    <p class="soon" data-soon><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Download em breve para Android</span></p>
+    <a class="btn " data-ready hidden data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Peguei: baixar APK</a>
     <p class="meta">Versão <span data-version>1.0.0</span> · Android, cerca de 55 MB, grátis</p>
   </div>
 </section>
 </main>
 <footer class="wrap"><p>Faltou, lista de mercado. Versão <span data-version>1.0.0</span>. As telas e demonstrações usam dados fictícios.</p></footer>
-<div class="dock" hidden><p><b>Faltou</b><small>Android, 55 MB, grátis</small></p><a class="btn " data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a></div>
+<div class="dock" hidden><p><b>Faltou</b><small>Android, 55 MB, grátis</small></p><p class="soon" data-soon><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>Download em breve<span class="sr"> para Android</span></span></p><a class="btn " data-ready hidden data-apk href="#instalar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-5-5m5 5 5-5M5 20h14"/></svg>Baixar APK</a></div>
 </body>
 </html>
