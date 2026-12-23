@@ -10,9 +10,14 @@ Dê dois cliques em `index.html`, ou sirva a pasta:
 npx serve .
 ```
 
-## Link do APK
+## Download (hoje: em breve)
 
-Fica só em `config.js`, junto com o número da versão mostrado na página (o mesmo do `app.json` do app). O arquivo precisa ser publicado na release com o nome `faltou.apk`; até lá o botão leva a uma página de erro.
+Tudo se controla em `config.js`, junto com o número da versão mostrado na página (o mesmo do `app.json` do app).
+
+- `FALTOU_APK = ''`: a página mostra "Download em breve para Android", sem link.
+- Para religar: publique a release com o arquivo `faltou.apk` e coloque o endereço em `FALTOU_APK` (está no comentário do próprio arquivo). Botões e textos voltam sozinhos.
+
+No `index.html`, `data-soon` marca o que aparece antes do download e `data-ready` o que aparece depois. Sem JavaScript a página fica sempre em "em breve".
 
 ## Arquivos
 
