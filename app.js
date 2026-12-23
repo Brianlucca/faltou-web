@@ -71,7 +71,6 @@
     extra[scene.name]?.(el, step);
   }
 
-  // Quadro parado (movimento reduzido): o passo que melhor conta a história.
   const still = { miss: 0 };
   function rest() {
     scenes.forEach((s) => {
@@ -117,7 +116,6 @@
     run();
   });
 
-  // Entrada ao rolar: nada fica escondido se a animação não rodar.
   const enter = new IntersectionObserver((entries) => entries.forEach((e) => {
     if (!e.isIntersecting) return;
     enter.unobserve(e.target);
