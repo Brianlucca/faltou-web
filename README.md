@@ -12,7 +12,7 @@ npx serve .
 
 ## Download (ligado)
 
-Tudo se controla em `config.js`, junto com o número da versão mostrado na página (o mesmo do `app.json` do app).
+Tudo se controla em `config.js`, junto com o número da versão mostrado na página (o mesmo do `app.json` do app). Lá também fica `FALTOU_NOVIDADES`, a lista do bloco "Novidades": troque a cada versão (lista vazia esconde o bloco).
 
 - `FALTOU_APK = ''`: a página mostra "Download em breve para Android", sem link.
 - Para religar: publique a release com o arquivo `faltou.apk` e coloque o endereço em `FALTOU_APK` (`https://github.com/Brianlucca/faltou/releases/latest/download/faltou.apk`). Botões e textos voltam sozinhos.
