@@ -164,7 +164,6 @@ section.news { padding-block: clamp(2.5rem, 6vw, 4rem); }
 .tools button:disabled { opacity: .35; cursor: default; }
 .shots { display: flex; gap: 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-block: 1.5rem .5rem; scrollbar-width: none; }
 .shot { flex: 0 0 min(264px, 72vw); scroll-snap-align: start; }
-.dark-note { margin-top: 1rem; color: var(--muted); }
 .shot img { border: 8px solid #0b0f14; border-radius: 30px; }
 .shot figcaption { font-weight: 800; text-align: center; margin-top: .75rem; }
 

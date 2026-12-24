@@ -150,7 +150,6 @@
   function theme(name) {
     sets.forEach((s) => (s.hidden = s.dataset.set !== name));
     themes.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', b.dataset.theme === name));
-    document.querySelector('.dark-note').hidden = name !== 'dark';
     edges();
   }
   themes.hidden = false;
