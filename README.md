@@ -19,6 +19,13 @@ Tudo se controla em `config.js`, junto com o número da versão mostrado na pág
 
 No `index.html`, `data-soon` marca o que aparece antes do download e `data-ready` o que aparece depois. Sem JavaScript a página fica sempre em "em breve".
 
+## Contador de downloads
+
+O número ao lado da versão vem direto do GitHub: a página soma os downloads do `faltou.apk` em todas as releases de `Brianlucca/faltou` (até as 100 mais recentes). Não usa banco de dados.
+
+- Conta downloads, não instalações nem pessoas: baixar duas vezes ou atualizar pelo link da release conta de novo.
+- Apagar uma release (ou trocar o arquivo dela) apaga a contagem daquele arquivo.
+
 ## Arquivos
 
 - `index.html`: conteúdo
