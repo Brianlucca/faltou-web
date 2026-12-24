@@ -21,6 +21,24 @@
     document.querySelectorAll('[data-news]').forEach((n) => (n.hidden = false));
   }
 
+  if (window.FALTOU_APK && window.FALTOU_RELEASES) {
+    // Se o GitHub não responder (ou passar do limite de consultas), o número só não aparece.
+    fetch(window.FALTOU_RELEASES)
+      .then((r) => (r.ok ? r.json() : Promise.reject()))
+      .then((releases) => {
+        const total = releases
+          .flatMap((release) => release.assets)
+          .filter((asset) => asset.name === 'faltou.apk')
+          .reduce((sum, asset) => sum + asset.download_count, 0);
+        if (!total) return;
+        document.querySelectorAll('[data-downloads]').forEach((n) => {
+          n.textContent = ` · ${total.toLocaleString('pt-BR')} ${total === 1 ? 'download' : 'downloads'}`;
+          n.hidden = false;
+        });
+      })
+      .catch(() => {});
+  }
+
   const money = (cents) => 'R$ ' + (cents / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2 });
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const button = document.querySelector('.pause');
