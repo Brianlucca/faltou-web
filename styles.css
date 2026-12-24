@@ -81,6 +81,15 @@ section.wrap { padding-block: clamp(3.5rem, 9vw, 7rem); }
 .js [data-at].on { opacity: 1; transform: none; }
 [data-at]:not(.chart i), .miss, .got, .paper { transition: opacity .35s, transform .45s cubic-bezier(.3,1.5,.5,1), max-height .4s, margin .4s, padding .4s, border-width .4s; }
 
+.news-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; }
+.hero .news-link { color: var(--tag); }
+section.news { padding-block: clamp(2.5rem, 6vw, 4rem); }
+.news h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); }
+.news ul { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: .75rem; }
+.news li { background: var(--surface); border-left: 6px solid var(--tag); border-radius: 6px 16px 16px 6px; padding: 1rem 1.1rem; }
+.news h3 { font-size: 1.1rem; margin-bottom: .3rem; }
+.news p { color: var(--muted); font-size: .95rem; }
+
 .problem h2 { max-width: 12em; }
 .receipts { display: grid; gap: 1.5rem; }
 .receipt { background: var(--paper); padding: 1.75rem 1.5rem 2.25rem; -webkit-mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%; mask: conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) 50% / 18px 100%; }
