@@ -1,9 +1,9 @@
-window.FALTOU_VERSION = '1.3.1';
+window.FALTOU_VERSION = '1.3.2';
 window.FALTOU_APK = 'https://github.com/Brianlucca/faltou/releases/latest/download/faltou.apk';
 
 // Novidades da versão acima. Troque a cada versão; lista vazia esconde o bloco.
 window.FALTOU_NOVIDADES = [
-  ['Câmera no último modo', 'Abre direto em etiqueta ou código de barras, o que você usou por último.'],
-  ['Aviso de versão nova', 'Aparece também na aba Lista e é conferido de novo quando você volta ao app.'],
-  ['Ícone do Cupom', 'O botão voltou ao ícone anterior, com o nome escrito.'],
+  ['Menos bateria', 'A tela só fica acesa enquanto você usa a compra, e a câmera desliga depois de um minuto parada.'],
+  ['Sincronização mais leve', 'O app confere a conta menos vezes e não regrava o que não mudou.'],
+  ['Botão Cupom mais limpo', 'Só o ícone e o nome, sem contorno.'],
 ];
