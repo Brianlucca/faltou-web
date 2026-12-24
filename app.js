@@ -10,6 +10,17 @@
     document.querySelectorAll('[data-version]').forEach((n) => (n.textContent = window.FALTOU_VERSION));
   }
 
+  const news = window.FALTOU_NOVIDADES || [];
+  if (news.length) {
+    const list = document.querySelector('.news ul');
+    news.forEach(([title, text]) => {
+      const item = list.appendChild(document.createElement('li'));
+      item.appendChild(document.createElement('h3')).textContent = title;
+      item.appendChild(document.createElement('p')).textContent = text;
+    });
+    document.querySelectorAll('[data-news]').forEach((n) => (n.hidden = false));
+  }
+
   const money = (cents) => 'R$ ' + (cents / 100).toLocaleString('pt-BR', { minimumFractionDigits: 2 });
   const reduce = matchMedia('(prefers-reduced-motion: reduce)');
   const button = document.querySelector('.pause');
